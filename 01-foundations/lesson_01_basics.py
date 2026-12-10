@@ -22,3 +22,7 @@ weakly_hours = int(daily_hours) * 7
 
 print(f'probibly i will code around {weakly_hours} hours in a weak')
 
+
+
+
+# mini challange
