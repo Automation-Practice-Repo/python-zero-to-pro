@@ -6,7 +6,7 @@ Tracking my 5-stage journey to mastering Python with modern tooling (`uv`, `ruff
 ## Progress Tracker
 
 ### Stage 1: Foundations & Core Syntax (Weeks 1–3)
-- [ ] Environment setup (Python 3.15 + `uv`)
+- [*] Environment setup (Python 3.15 + `uv`)
 - [ ] Control flow, data structures & comprehensions
 - [ ] Functions, scope, `pathlib`, error handling
 - [ ] **Milestone:** CLI Expense Tracker (`01-foundations/`)
